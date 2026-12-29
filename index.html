@@ -1,113 +1,72 @@
-<html>
-	<head>
-		<link href="style.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-		<title>Your Name resume</title>
-	</head>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara Mustafazade, PhD | Economist</title>
+<meta name="description" content="Sara Mustafazade, economist and PhD in Economics, with research in sustainable finance, financial markets, and EU climate policy.">
+<style>
+:root{color-scheme:light;--green:#123d32;--deep:#0f3029;--sage:#d8e6db;--ink:#172a27;--muted:#54665f;--cream:#f8f6f0;--paper:#fff;--line:#d5ddd5;--accent:#a9c5ac;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 var(--sans)}a{color:inherit;text-underline-offset:4px}a:hover{color:#246b50}a:focus-visible,button:focus-visible{outline:3px solid #b97d32;outline-offset:4px}.wrap{max-width:1120px;padding-inline:32px;margin:auto}.sitebar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}.brand{font-family:var(--serif);font-size:21px;font-weight:bold;text-decoration:none;letter-spacing:-.4px}.nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;font-weight:600}.nav a{text-decoration:none}.hero{background:var(--deep);color:#fff;padding:82px 0 70px}.hero-grid{display:grid;grid-template-columns: minmax(0,1.58fr) minmax(0,1fr);gap:64px;align-items:end}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:650;font-size:13px;color:var(--accent);margin:0 0 18px}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,6.2vw,5.25rem);line-height:1.04;letter-spacing:-.05em;margin:0 0 20px}.hero h1 span{display:block;color:#a9c5ac;font-size:.61em;letter-spacing:-.035em;margin-top:8px}.lede{font-size:18px;line-height:1.65;color:#e4ede6;max-width:640px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:600 15px var(--sans);min-height:44px;padding:12px 19px;border-radius:4px;border:1px solid currentColor}.btn.primary{background:#e5efdf;color:var(--deep);border-color:#e5efdf}.btn.secondary{color:white;border-color:#73988a}.btn:hover{background:#c9e0ca;color:var(--deep)}.hero-aside{border-left:1px solid #73988a;padding-left:28px}.hero-aside p{margin:0 0 22px;color:#dbe8df;font-size:15px}.hero-aside strong{font:400 25px/1.25 var(--serif);color:#fff;display:block;margin-bottom:4px}.hero-aside p:last-child{margin-bottom:0}
+section.block{padding:57px 0;border-bottom:1px solid var(--line)}.section-title{display:flex;align-items:baseline;gap:22px;justify-content:space-between;margin-bottom:24px}.section-title h2{font:400 clamp(2rem,4vw,2.7rem)/1.15 var(--serif);letter-spacing:-.035em;margin:0;color:var(--green)}.section-title p{margin:0;font-size:14px;color:var(--muted);max-width:440px}.research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.paper{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:23px;display:flex;flex-direction:column;min-width:0}.tag{display:inline-flex;align-self:start;background:#e5eee4;color:var(--green);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:3px;margin:0 0 15px}.paper h3{font:600 21px/1.32 var(--serif);letter-spacing:-.014em;margin:0 0 9px}.authors{font-size:14px;color:var(--muted);margin:0 0 12px}.paper .summary{font-size:15px;margin:0 0 18px}.paper .paper-link{margin-top:auto;font-size:15px;font-weight:700;color:#205d44}.paper .status{font-size:14px;color:var(--muted);margin-top:auto}.thesis{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;background:#e5eee4;border:1px solid #cadbcd;border-radius:8px;padding:28px;margin-top:18px}.thesis h3{font:400 27px/1.15 var(--serif);margin:5px 0 9px;color:var(--green)}.thesis p{margin:0 0 10px}.thesis .meta{font-size:14px;color:var(--muted)}.thesis .link{display:inline-block;font-weight:700;color:#1c5e42}.thesis .note{font-size:14px;color:var(--muted);margin:7px 0 0}
+.two{display:grid;grid-template-columns: minmax(0,1.48fr) minmax(0,1fr);gap:45px}.timeline{display:grid;gap:24px}.role{padding-bottom:22px;border-bottom:1px solid var(--line)}.role:last-child{padding-bottom:0;border-bottom:0}.date{color:var(--muted);font-size:14px;margin:0 0 4px;font-weight:600}.role h3{font:600 23px/1.3 var(--serif);margin:0}.org{font-weight:600;color:var(--green);margin:4px 0 8px}.role ul{margin:.5rem 0 0;padding-left:1.2rem}.role li{padding-left:3px;margin:6px 0}.sidebar{background:#fff;border:1px solid var(--line);border-radius:8px;padding:25px;align-self:start}.sidebar h3{font:600 21px/1.2 var(--serif);margin:0 0 12px;color:var(--green)}.sidebar h3:not(:first-child){margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}.sidebar p{margin:0 0 7px;font-size:15px}.chiprow{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.chip{padding:5px 10px;background:#edf2eb;font-size:14px;border-radius:4px}.education-list{padding:0;margin:0;list-style:none}.education-list li{padding:14px 0;border-bottom:1px solid var(--line)}.education-list li:first-child{padding-top:0}.education-list li:last-child{border:0}.education-list strong{display:block;font:600 19px/1.35 var(--serif)}.education-list span{font-size:15px;color:var(--muted)}.recognition{background:#e8ede7;border-radius:8px;padding:26px}.recognition h3{font:600 22px var(--serif);margin:0 0 12px}.recognition ul{padding-left:19px;margin:0}.recognition li{margin:8px 0;font-size:15px}.footer{background:var(--deep);color:#e6efe7;padding:34px 0}.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}.footer .name{font:400 23px var(--serif);margin:0}.footer p{margin:4px 0;font-size:14px;color:#c1d9cb}.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}.footer a:hover{color:white}.skip{position:absolute;left:8px;top:-300px;background:#fff;padding:10px;color:#123d32;z-index:10}.skip:focus{top:8px}
+@media(max-width:850px){.hero-grid,.two{grid-template-columns:1fr;gap:28px}.hero{padding-block:58px}.hero-aside{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-left:0;border-top:1px solid #73988a;padding:20px 0 0}.hero-aside p{margin:0}.hero-aside strong{font-size:21px}.research-grid{grid-template-columns:1fr}.section-title{display:block}.section-title p{margin-top:8px}.thesis{grid-template-columns:1fr;gap:12px}.nav{gap:14px}}
+@media(max-width:560px){.wrap{padding-inline:20px}.sitebar{align-items:flex-start;display:block;padding-block:16px}.nav{margin-top:9px;gap:13px;row-gap:5px}.hero{padding:43px 0 36px}.hero h1{font-size:3.05rem}.hero-aside{grid-template-columns:1fr 1fr;gap:18px}.lede{font-size:17px}.section-title h2{font-size:2rem}section.block{padding:36px 0}.paper,.thesis,.sidebar,.recognition{padding:20px}.footer{padding:24px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:black;font-size:11pt}.hero{background:white;color:black;padding:15px 0}.hero h1,.hero h1 span,.lede,.hero-aside strong,.hero-aside p,.eyebrow{color:black}.hero h1{font-size:36pt}.hero-aside{display:none}.nav,.actions,.skip{display:none}.sitebar{padding:0}.wrap{max-width:none;padding-inline:0}.research-grid{display:block}.paper,.thesis,.sidebar,.recognition{background:white;break-inside:avoid;padding:12px;margin:10px 0}.paper h3{font-size:15pt}.section-title h2{font-size:21pt}section.block{padding:16px 0}.two{display:block}.footer{background:white;color:black;padding:0}.footer p{color:black}.footer-links{color:black}}
 
-	<body>
-		<header id="header">
-			<!-- resume header with your name and title -->
-			<h1> <b> Sara Mustafazade</b> </h1>
-			<hr>
-			Ph.D student at University of Montpellier
-			<hr>
-		</header>
-		<main>
-			<article id="mainLeft">
-				<section>
-					<h2>CONTACT</h2>
-					<p>
-                        <i class="fa fa-envelope" aria-hidden="true"></i>
-                        <a href="ssmustafazade@gmail.com">ssmustafazade@gmail.com</a>
-                    </p>
-                    <p>
-                        <i class="fab fa-github" aria-hidden="true"></i>
-                        <a href="https://github.com/sara-mustafazade">sara-mustafazade</a>
-                    </p>
-                    <p>
-                        <i class="fab fa-linkedin" aria-hidden="true"></i>
-                        <a href="https://www.linkedin.com/in/mustafazade-sara-b4015a133/">saramustafazade</a>
-                    </p>
-				</section>
-				<section>
-					<h2>SKILLS</h2>
-					<p>Software: R, Github, STATA, Python </p>
-                    <p>Languages:  Azerbaijani (native), English (fluent), Russian (fluent), Turkish (fluent), French (conversational)</p>
-				</section>
-				<section>
-					<h2>EDUCATION</h2>
-					<h3>Ph.D in Economics</h3>
-	<p>
-		University of Montpellier
-	</p>
-	<p>
-		2020- Present
-	</p>
-	<p>
-		Laboratory: Montpellier	Research in Economics (MRE)
-	</p>
-                    <h3> Master's degree in Economics</h3>
-    <p> 
-        University of Nice Cote D'Azur
-    </p> 
-    <p>
-        2018-2020
-    </p>
-	<p>Major: Social Interaction and Economic Dynamics</p>               
-				</section>            
-			</article>
-			<article id="mainRight">
-				<section>
-					<h2>WORK EXPERIENCE</h2>
-					<h3>University of Montpellier | 2020 - Present</h3>
-<p>
-    Temporary teaching and research assistant (ATER) | 2023- 2025
-</p>
-<ul>
-		<li> Lecturer: Mathematics for Economists 1 (150 h), English 2 (30 h), Microeconomics ( 75 h), Game Theory (90 h).</li>
-		<li> Researcher for various economics subjects.</li>
-		<li> Administrative activities: PhD Student Representative on the Laboratory Council (Montpellier Research in Economics) and the Member of the EDEG Council (Doctoral School of Economics and Management).</li>
-</ul>
-<p>
-    Doctoral grant in economics | 2020- 2023
-</p>
-<ul>
-    <li>Lecturer: Mathematics for Economists 2 (120 h).</li>
-    <li>Designed an experiment and collected data from online and in-lab experiment.</li>
-    <li>Econometric analysis of the experimental and bond data.</li>
-</ul>
-				</section>
-			<section>
-				<h2> WORKS IN PROGRESS </h2>
-				<ul>
-					<li> Market volatility and investor behavior towards green, brown, and neutral assets. Sara Mustafazade, Sebastien Duchene,
-						Dimitri Dubois, Eric Guerci. </li>
-					<li>  Reliability or Returns: Granger causality analysis of green, treasury, and corporate bond indices. Sara Mustafazade and
-						François Benhmad. </li>	
-					<li> Exploring the link: CO2 emissions and Green Finance Development Index. Sara Mustafazade and François Benhmad. </li>
-					<li> Heterogeneity of Beliefs and Behavior in Sustainable Asset Markets: Gender Differences. Sara Mustafazade,
-						Sebastien Duchene. </li>	
-				</ul>
-			</section>	
-			<section>
-				<h2> CONFERENCE PRESENTATIONS </h2>  
-				<h3> Presented Paper: Market volatility and investor behavior towards green, brown, and neutral assets. Sara Mustafazade, Sebastien Duchene,
-					Dimitri Dubois, Eric Guerci. </h3>
-					<ul>
-						<li> Experimental Sustainable Finance Symposium at Nijmegen School of Management, 26/04/2024 at Radboud University.</li>
-						<li> Innsbruck Spring Summit – "(Un)Ethical Behavior in Market", 11/05/2023 at the University of Innsbruck. </li>
-						<li> ASFEE Conference of the French Experimental Economics Association, 25/05/2023 at the University of Montpellier. </li>
-						<li> SABE- IAREP International Association for Research in Economic Psychology and the Advancement of Behavioral Economics 07/06/2023 at the University of Nice Côte d’Azur. </li>
-						<li> Experimental Finance Experimental Economics & Finance (ULEEF) and the Society for Finance (SEF) 19/06/2023 in
-							Sofia, Bulgaria. </li>
-						<li> ESA (Economic Science Association) World Meeting: 03/09/2022 at the University of Bologna, and 26/06/2023 at the University of Lyon.
-						</li>	
-
-
-					</ul>
-			</section>
-			</article>
-		</main>
-	</body>
-</html>
+.skill-group{margin:0 0 18px}.skill-group:last-of-type{margin-bottom:0}.skill-group h4,.recognition h4{font-size:15px;line-height:1.35;color:var(--green);margin:0 0 8px;font-weight:700}.skill-list{margin:0;padding-left:17px;font-size:15px;line-height:1.55}.skill-list li{margin:5px 0}.tool-levels{margin:0;font-size:15px;line-height:1.55}.tool-levels dt{font-weight:700;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:.035em;margin:10px 0 3px}.tool-levels dd{margin:0 0 10px}.degree-specialisation{margin:3px 0 5px;color:var(--green);font-size:15px;font-weight:600}.recognition h4:not(:first-of-type){margin-top:20px}.conference-intro{margin:0 0 20px;max-width:820px}.conference-intro a{font-weight:600;color:#205d44}.conference-list{margin:0;padding:0;list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}.conference-list li{display:grid;grid-template-columns:104px minmax(0,1fr) 165px;align-items:start;gap:20px;padding:19px 24px;border-bottom:1px solid var(--line)}.conference-list li:last-child{border-bottom:0}.conference-list time{font-weight:700;font-size:14px;color:var(--green);padding-top:2px}.conference-list h3{font:600 19px/1.35 var(--serif);margin:0 0 4px;color:var(--ink)}.conference-list p,.conference-list .location{margin:0;font-size:14px;color:var(--muted);line-height:1.5}.conference-list .location{text-align:right;font-weight:600;padding-top:2px}
+@media(max-width:850px){.conference-list li{grid-template-columns:82px minmax(0,1fr);gap:5px 16px}.conference-list .location{grid-column:2;text-align:left;padding-top:0}}@media(max-width:560px){.conference-list li{grid-template-columns:1fr;gap:6px;padding:16px 19px}.conference-list .location{grid-column:1}.conference-list time{padding:0}.conference-list h3{font-size:18px}}
+@media print{.conference-list li{break-inside:avoid;padding:8px;grid-template-columns:84px minmax(0,1fr) 120px}.conference-list .location{grid-column:auto;text-align:right}.conference-list h3{font-size:13pt}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap sitebar"><a class="brand" href="#top">Sara Mustafazade</a><nav class="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#education">Education</a><a href="#conferences">Conferences</a><a href="#contact">Contact</a></nav></div>
+<header class="hero" id="top"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Economist · Paris, France</p>
+<h1>Sara Mustafazade<span>PhD in Economics</span></h1>
+<p class="lede">I study sustainable finance, financial-market dynamics and climate policy, combining time-series and panel econometrics with incentivised experiments. I bring rigorous economic research together with practical experience in financial operations.</p>
+<div class="actions"><a class="btn primary" href="#research">Explore my research</a><a class="btn secondary" href="mailto:ssmustafazade@gmail.com">Get in touch</a></div>
+</div><aside class="hero-aside" aria-label="Profile highlights"><p><strong>University of Montpellier</strong>PhD awarded in December 2025</p><p><strong>CACEIS</strong>Client Operations Officer since May 2026</p><p><strong>Applied econometrics</strong>Financial markets · Climate policy · Investor behaviour</p></aside></div></header>
+<main id="main">
+<section class="block" id="research"><div class="wrap">
+<div class="section-title"><h2>Selected research</h2><p>Working papers and doctoral research spanning financial behaviour, market volatility and environmental policy.</p></div>
+<div class="research-grid">
+<article class="paper"><span class="tag">Behavioural finance</span><h3>Sustainable by Choice, Contrarian by Habit: How Finance Professionals React to ESG and Volatility</h3><p class="authors">With Sébastien Duchêne, Dimitri Dubois and Eric Guerci</p><p class="summary">An incentivised experiment with 550 participants examines how sustainability preferences and volatility shocks shape investment decisions. Financial professionals favour green investments and trade contrarian across asset types after shocks.</p><a class="paper-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6170025">Read working paper on SSRN</a></article>
+<article class="paper"><span class="tag">Climate economics</span><h3>Pricing Carbon, Cutting Emissions? EU-Wide Evidence from a Carbon Pricing Index</h3><p class="authors">Doctoral research</p><p class="summary">Evaluates the association between carbon pricing and carbon emissions across EU countries, using a harmonised carbon pricing index and panel econometric methods.</p><span class="status">Working paper</span></article>
+<article class="paper"><span class="tag">Financial markets</span><h3>Dynamic Linkages and Volatility Spillovers Between Green, Corporate, and Treasury Bonds: A Regime-Switching VAR Analysis</h3><p class="authors">With François Benhmad</p><p class="summary">Studies how return linkages and volatility spillovers across bond markets change between calm and crisis regimes using time-series econometrics.</p><span class="status">Working paper</span></article>
+</div>
+<article class="thesis"><div><span class="tag">Doctoral thesis · 2025</span><h3>Essays on Green Finance</h3><p class="meta">University of Montpellier · Defended 4 December 2025<br>Supervisors: François Benhmad and Jules Sadefo-Kamdem</p><a class="link" href="https://theses.fr/s356512">Official thesis record on theses.fr</a><p class="note">The full text is awaiting university processing.</p></div><div><p>Three complementary essays approach sustainable finance through investment behaviour, bond-market spillovers and European carbon pricing policy.</p><p>Methods include experimental economics, regime-specific time-series analysis and panel econometric modelling.</p></div></article>
+</div></section>
+<section class="block" id="experience"><div class="wrap"><div class="section-title"><h2>Professional experience</h2></div><div class="two">
+<div class="timeline">
+<article class="role"><p class="date">May 2026 – Present · Montrouge, France</p><h3>Client Operations Officer</h3><p class="org">CACEIS Investor Services · Income Service / Custody</p><ul><li>Reconcile client balances and validate securities income and corporate actions.</li><li>Develop Excel VBA tools to streamline daily tasks and support team workflow tracking.</li><li>Use Excel, internal financial systems and Jira to manage operational issues.</li></ul></article>
+<article class="role"><p class="date">September 2023 – August 2025</p><h3>Teaching &amp; Research Assistant (ATER)</h3><p class="org">University of Montpellier</p><ul><li>Taught mathematics, microeconomics, game theory and English for economists.</li><li>Developed course materials and assessments for undergraduate and graduate students.</li><li>Presented research at international academic conferences.</li></ul></article>
+<article class="role"><p class="date">October 2020 – 2023</p><h3>Doctoral researcher</h3><p class="org">Montpellier Research in Economics (MRE)</p><ul><li>Designed incentivised experiments and analysed experimental, financial and macroeconomic datasets.</li><li>Represented doctoral students on the MRE laboratory and doctoral school councils.</li></ul></article>
+</div>
+<aside class="sidebar" id="expertise" aria-labelledby="expertise-title">
+<h3 id="expertise-title">Technical &amp; analytical expertise</h3>
+<div class="skill-group"><h4>Econometrics &amp; statistics</h4><ul class="skill-list"><li>Time-series modelling, VAR, regime-specific analysis, GARCH and volatility spillovers</li><li>Panel econometrics, fixed effects, dynamic models and causal inference</li><li>Hypothesis testing, regression analysis and robustness checks</li></ul></div>
+<div class="skill-group"><h4>Experimental economics</h4><p>Design, implementation and analysis of incentivised economic and financial experiments; investor behaviour and belief elicitation.</p></div>
+<div class="skill-group"><h4>Programming &amp; data tools</h4>
+<dl class="tool-levels"><dt>Advanced</dt><dd><strong>R</strong> — statistical modelling, econometric analysis and data visualisation</dd><dt>Proficient</dt><dd><strong>Excel / VBA, Microsoft Office</strong> — automation, reporting and workflow tools<br><strong>GitHub, LaTeX</strong> — version control, reproducible research and academic writing</dd><dt>Working knowledge</dt><dd><strong>Stata, Python, Power BI</strong> — statistical analysis, data handling and visualisation</dd></dl></div>
+<h3>Languages</h3><p><strong>Azerbaijani</strong> — native</p><p><strong>English &amp; Russian</strong> — fluent</p><p><strong>French &amp; Turkish</strong> — full professional proficiency</p></aside>
+</div></div></section>
+<section class="block" id="education"><div class="wrap"><div class="section-title"><h2>Education &amp; academic engagement</h2></div><div class="two"><ul class="education-list">
+<li><strong>PhD in Economics</strong><span>University of Montpellier · October 2020 – December 2025</span></li><li><strong>MSc in Economics (Research)</strong><p class="degree-specialisation">Social Interactions and Economic Dynamics</p><span>University of Nice Côte d’Azur · September 2018 – July 2020</span></li><li><strong>MSc in Marketing</strong><span>Azerbaijan State Economic University · 2018</span></li><li><strong>BSc in Commerce</strong><span>Azerbaijan State Economic University · 2017</span></li></ul>
+<div class="recognition"><h3>Research community &amp; recognition</h3><h4>Academic service</h4><ul><li>Member, Management Science Reproducibility Collaboration (research on reproducibility in management science).</li><li>Co-organiser, International Panel Data Conference, University of Montpellier (2025).</li><li>Doctoral student representative, Montpellier Research in Economics laboratory council (2022–2026); member of the EDEG doctoral school council.</li></ul><h4>Grants &amp; awards</h4><ul><li>Doctoral Grant in Economics, University of Montpellier (2020–2023).</li><li>Research Grant, Institut Europlace de Finance (€10,000; 2016–2020).</li><li>ELMI Grant of Excellence, University of Nice Côte d’Azur (€7,500; 2018–2019).</li></ul></div></div></div></section>
+<section class="block" id="conferences"><div class="wrap">
+<div class="section-title"><h2>Conference presentations</h2><p>Seven presentations across international meetings in experimental economics, behavioural finance and sustainable finance.</p></div>
+<p class="conference-intro">Presentations of earlier versions of <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6170025">Sustainable by Choice, Contrarian by Habit</a>, co-authored with Sébastien Duchêne, Dimitri Dubois and Eric Guerci.</p>
+<ol class="conference-list" aria-label="Conference presentations in reverse chronological order">
+<li><time datetime="2024-04">Apr 2024</time><div><h3>Experimental Sustainable Finance Symposium</h3><p>Nijmegen School of Management, Radboud University</p></div><span class="location">Nijmegen, Netherlands</span></li>
+<li><time datetime="2023-06">Jun 2023</time><div><h3>Economic Science Association (ESA) World Meeting</h3><p>University of Lyon</p></div><span class="location">Lyon, France</span></li>
+<li><time datetime="2023-06">Jun 2023</time><div><h3>Experimental Finance Conference</h3><p>Experimental Economics &amp; Finance (ULEEF) and Society for Finance (SEF)</p></div><span class="location">Sofia, Bulgaria</span></li>
+<li><time datetime="2023-06">Jun 2023</time><div><h3>SABE–IAREP International Conference</h3><p>Society for the Advancement of Behavioral Economics &amp; International Association for Research in Economic Psychology · University of Nice Côte d’Azur</p></div><span class="location">Nice, France</span></li>
+<li><time datetime="2023-05">May 2023</time><div><h3>ASFEE Conference</h3><p>French Experimental Economics Association · University of Montpellier</p></div><span class="location">Montpellier, France</span></li>
+<li><time datetime="2023-05">May 2023</time><div><h3>Innsbruck Spring Summit – (Un)Ethical Behavior in Market</h3><p>University of Innsbruck</p></div><span class="location">Innsbruck, Austria</span></li>
+<li><time datetime="2022-09">Sep 2022</time><div><h3>Economic Science Association (ESA) Meeting</h3><p>University of Bologna</p></div><span class="location">Bologna, Italy</span></li>
+</ol>
+</div></section>
+</main><footer class="footer" id="contact"><div class="wrap"><div><p class="name">Sara Mustafazade, PhD</p><p>Economic research · Quantitative analysis · Financial operations</p></div><div class="footer-links"><a href="mailto:ssmustafazade@gmail.com">Email</a><a href="https://www.linkedin.com/in/mustafazade-sara-b4015a133/">LinkedIn</a><a href="https://github.com/sara-mustafazade">GitHub</a></div></div></footer>
+</body></html>
